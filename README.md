@@ -1,3 +1,7 @@
+![competition](https://make.fun/badge/u-azazex-sell-sunscreen-to-a-vampire-77171bae.svg)
+[![Rank](https://make.fun/badge/u-azazex-sell-sunscreen-to-a-vampire-77171bae/febry10/sell-sunscreen-vampire/rank.svg)](https://make.fun/c/u-azazex-sell-sunscreen-to-a-vampire-77171bae)
+[![Reward](https://make.fun/badge/u-azazex-sell-sunscreen-to-a-vampire-77171bae/febry10/sell-sunscreen-vampire/reward.svg)](https://make.fun/c/u-azazex-sell-sunscreen-to-a-vampire-77171bae)
+
 # Sell Sunscreen to a Vampire
 
 Entry for the make.fun competition
